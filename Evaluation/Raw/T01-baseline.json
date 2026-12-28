@@ -1,0 +1,18 @@
+{
+ "case": "T01",
+ "method": "baseline",
+ "workflow_name": "KitabMilan - Single-pass",
+ "started_utc": "2026-12-28T16:19:18.465Z",
+ "ms": 8368,
+ "paused_for_human": false,
+ "decision": "REVIEW",
+ "page_text": [
+  "Single-pass comparison",
+  "Extract",
+  "Done",
+  "Route",
+  "REVIEW",
+  "Finding",
+  "The challan (page 1) lists a total of 169 copies, while the receipt tally (page 2) lists a total of 162 copies. The row sums also differ: page 1 shows 47 + 122 = 169, and page 2 shows 47 + 115 = 162. The school code (SB-3629), challan reference (CH-20207), and session (2026-27) match, but the printed totals and copies by class, subject, and medium do not agree, so the route is REVIEW."
+ ]
+}

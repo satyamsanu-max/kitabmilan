@@ -1,0 +1,18 @@
+{
+ "case": "T17",
+ "method": "baseline",
+ "workflow_name": "KitabMilan - Single-pass",
+ "started_utc": "2026-12-28T16:22:23.483Z",
+ "ms": 15261,
+ "paused_for_human": false,
+ "decision": "REVIEW",
+ "page_text": [
+  "Single-pass comparison",
+  "Extract",
+  "Done",
+  "Route",
+  "REVIEW",
+  "Finding",
+  "The challan (page 1) and receipt (page 2) share the same session (2026-27), school code (SB-4362), challan reference (CH-71547), and total copies (335), but the receipt's record ID (IN-521) differs from the challan's (CH-71547), so the two forms do not fully agree."
+ ]
+}

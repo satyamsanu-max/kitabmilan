@@ -1,0 +1,1428 @@
+{
+  "P01": [
+    {
+      "kind": "issue",
+      "layout": "a",
+      "school": "SB-4099",
+      "ref": "CH-46864",
+      "year": "2026-27",
+      "date": "06 Apr 2026",
+      "rows": [
+        [
+          4,
+          "Mathematics",
+          "English",
+          114
+        ],
+        [
+          5,
+          "Mathematics",
+          "English",
+          101
+        ],
+        [
+          4,
+          "English",
+          "English",
+          80
+        ]
+      ],
+      "rid": "OUT-252",
+      "total": 295
+    },
+    {
+      "kind": "tally",
+      "layout": "a",
+      "school": "SB-4099",
+      "ref": "CH-46864",
+      "year": "2026-27",
+      "date": "07 Apr 2026",
+      "rows": [
+        [
+          4,
+          "English",
+          "English",
+          80
+        ],
+        [
+          5,
+          "Mathematics",
+          "English",
+          101
+        ],
+        [
+          4,
+          "Mathematics",
+          "English",
+          114
+        ]
+      ],
+      "rid": "IN-582",
+      "total": 295
+    }
+  ],
+  "P02": [
+    {
+      "kind": "issue",
+      "layout": "a",
+      "school": "SB-7178",
+      "ref": "CH-75526",
+      "year": "2026-27",
+      "date": "06 Apr 2026",
+      "rows": [
+        [
+          6,
+          "Mathematics",
+          "Assamese",
+          75
+        ],
+        [
+          7,
+          "Mathematics",
+          "Assamese",
+          65
+        ],
+        [
+          6,
+          "Science",
+          "English",
+          60
+        ]
+      ],
+      "rid": "OUT-465",
+      "total": 200
+    },
+    {
+      "kind": "tally",
+      "layout": "a",
+      "school": "SB-7178",
+      "ref": "CH-75526",
+      "year": "2026-27",
+      "date": "07 Apr 2026",
+      "rows": [
+        [
+          6,
+          "Science",
+          "English",
+          60
+        ],
+        [
+          7,
+          "Mathematics",
+          "Assamese",
+          75
+        ],
+        [
+          6,
+          "Mathematics",
+          "Assamese",
+          65
+        ]
+      ],
+      "rid": "IN-660",
+      "total": 200
+    }
+  ],
+  "P03": [
+    {
+      "kind": "issue",
+      "layout": "b",
+      "school": "SB-7941",
+      "ref": "CH-57725",
+      "year": "2026-27",
+      "date": "06 Apr 2026",
+      "rows": [
+        [
+          6,
+          "Science",
+          "English",
+          47
+        ],
+        [
+          7,
+          "Science",
+          "English",
+          101
+        ],
+        [
+          6,
+          "English",
+          "English",
+          91
+        ],
+        [
+          7,
+          "English",
+          "English",
+          128
+        ]
+      ],
+      "rid": "OUT-245",
+      "total": 367
+    },
+    {
+      "kind": "tally",
+      "layout": "b",
+      "school": "SB-7941",
+      "ref": "CH-57725",
+      "year": "2026-27",
+      "date": "07 Apr 2026",
+      "rows": [
+        [
+          6,
+          "Science",
+          "English",
+          null
+        ],
+        [
+          7,
+          "Science",
+          "English",
+          101
+        ],
+        [
+          6,
+          "English",
+          "English",
+          91
+        ],
+        [
+          7,
+          "English",
+          "English",
+          128
+        ]
+      ],
+      "rid": "IN-626",
+      "blur": true,
+      "total": 367
+    }
+  ],
+  "P04": [
+    {
+      "kind": "issue",
+      "layout": "b",
+      "school": "SB-1208",
+      "ref": "CH-23525",
+      "year": "2026-27",
+      "date": "06 Apr 2026",
+      "rows": [
+        [
+          6,
+          "Mathematics",
+          "Assamese",
+          69
+        ],
+        [
+          7,
+          "Mathematics",
+          "Assamese",
+          80
+        ],
+        [
+          6,
+          "English",
+          "English",
+          72
+        ]
+      ],
+      "rid": "OUT-264",
+      "total": 221
+    },
+    {
+      "kind": "tally",
+      "layout": "b",
+      "school": "SB-1208",
+      "ref": "CH-23525",
+      "year": "2026-27",
+      "date": "07 Apr 2026",
+      "rows": [
+        [
+          6,
+          "Mathematics",
+          "English",
+          69
+        ],
+        [
+          7,
+          "Mathematics",
+          "Assamese",
+          80
+        ],
+        [
+          6,
+          "English",
+          "English",
+          72
+        ]
+      ],
+      "rid": "IN-812",
+      "total": 221
+    }
+  ],
+  "T01": [
+    {
+      "kind": "issue",
+      "layout": "b",
+      "school": "SB-3629",
+      "ref": "CH-20207",
+      "year": "2026-27",
+      "date": "06 Apr 2026",
+      "rows": [
+        [
+          5,
+          "Mathematics",
+          "English",
+          47
+        ],
+        [
+          6,
+          "Mathematics",
+          "English",
+          122
+        ]
+      ],
+      "rid": "OUT-436",
+      "total": 169
+    },
+    {
+      "kind": "tally",
+      "layout": "b",
+      "school": "SB-3629",
+      "ref": "CH-20207",
+      "year": "2026-27",
+      "date": "07 Apr 2026",
+      "rows": [
+        [
+          5,
+          "Mathematics",
+          "English",
+          47
+        ],
+        [
+          6,
+          "Mathematics",
+          "English",
+          115
+        ]
+      ],
+      "rid": "IN-894",
+      "total": 162
+    }
+  ],
+  "T02": [
+    {
+      "kind": "issue",
+      "layout": "a",
+      "school": "SB-4918",
+      "ref": "CH-59146",
+      "year": "2026-27",
+      "date": "06 Apr 2026",
+      "rows": [
+        [
+          5,
+          "Mathematics",
+          "English",
+          85
+        ],
+        [
+          6,
+          "Mathematics",
+          "English",
+          57
+        ],
+        [
+          5,
+          "English",
+          "English",
+          58
+        ]
+      ],
+      "rid": "OUT-424",
+      "total": 200
+    },
+    {
+      "kind": "tally",
+      "layout": "a",
+      "school": "SB-4918",
+      "ref": "CH-59146",
+      "year": "2026-27",
+      "date": "07 Apr 2026",
+      "rows": [
+        [
+          5,
+          "English",
+          "English",
+          58
+        ],
+        [
+          6,
+          "Mathematics",
+          "English",
+          57
+        ],
+        [
+          5,
+          "Mathematics",
+          "English",
+          85
+        ]
+      ],
+      "rid": "IN-667",
+      "total": 200
+    }
+  ],
+  "T03": [
+    {
+      "kind": "issue",
+      "layout": "a",
+      "school": "SB-2941",
+      "ref": "CH-64774",
+      "year": "2026-27",
+      "date": "06 Apr 2026",
+      "rows": [
+        [
+          6,
+          "Mathematics",
+          "Assamese",
+          100
+        ],
+        [
+          7,
+          "Mathematics",
+          "Assamese",
+          100
+        ],
+        [
+          6,
+          "Science",
+          "English",
+          100
+        ]
+      ],
+      "rid": "OUT-311",
+      "total": 300
+    },
+    {
+      "kind": "tally",
+      "layout": "a",
+      "school": "SB-2941",
+      "ref": "CH-64774",
+      "year": "2026-27",
+      "date": "07 Apr 2026",
+      "rows": [
+        [
+          6,
+          "Science",
+          "English",
+          100
+        ],
+        [
+          7,
+          "Mathematics",
+          "Assamese",
+          120
+        ],
+        [
+          6,
+          "Mathematics",
+          "Assamese",
+          80
+        ]
+      ],
+      "rid": "IN-641",
+      "total": 300
+    }
+  ],
+  "T04": [
+    {
+      "kind": "issue",
+      "layout": "b",
+      "school": "SB-3694",
+      "ref": "CH-18998",
+      "year": "2026-27",
+      "date": "06 Apr 2026",
+      "rows": [
+        [
+          6,
+          "Mathematics",
+          "Assamese",
+          43
+        ],
+        [
+          7,
+          "Mathematics",
+          "Assamese",
+          79
+        ],
+        [
+          6,
+          "English",
+          "English",
+          45
+        ],
+        [
+          7,
+          "English",
+          "English",
+          59
+        ]
+      ],
+      "rid": "OUT-358",
+      "total": 226
+    }
+  ],
+  "T05": [
+    {
+      "kind": "issue",
+      "layout": "b",
+      "school": "SB-3353",
+      "ref": "CH-46199",
+      "year": "2026-27",
+      "date": "06 Apr 2026",
+      "rows": [
+        [
+          5,
+          "Mathematics",
+          "Assamese",
+          55
+        ],
+        [
+          6,
+          "Mathematics",
+          "Assamese",
+          97
+        ],
+        [
+          5,
+          "English",
+          "English",
+          89
+        ]
+      ],
+      "rid": "OUT-200",
+      "total": 241
+    },
+    {
+      "kind": "tally",
+      "layout": "b",
+      "school": "SB-3353",
+      "ref": "CH-46199",
+      "year": "2026-27",
+      "date": "07 Apr 2026",
+      "rows": [
+        [
+          5,
+          "Mathematics",
+          "Assamese",
+          55
+        ],
+        [
+          6,
+          "Mathematics",
+          "Assamese",
+          97
+        ],
+        [
+          5,
+          "English",
+          "English",
+          89
+        ]
+      ],
+      "rid": "IN-731",
+      "total": 241
+    }
+  ],
+  "T06": [
+    {
+      "kind": "issue",
+      "layout": "a",
+      "school": "SB-4073",
+      "ref": "CH-15731",
+      "year": "2026-27",
+      "date": "06 Apr 2026",
+      "rows": [
+        [
+          6,
+          "Science",
+          "English",
+          120
+        ],
+        [
+          7,
+          "Science",
+          "English",
+          74
+        ]
+      ],
+      "rid": "OUT-370",
+      "total": 194
+    },
+    {
+      "kind": "tally",
+      "layout": "a",
+      "school": "SB-4074",
+      "ref": "CH-15731",
+      "year": "2026-27",
+      "date": "07 Apr 2026",
+      "rows": [
+        [
+          6,
+          "Science",
+          "English",
+          120
+        ],
+        [
+          7,
+          "Science",
+          "English",
+          74
+        ]
+      ],
+      "rid": "IN-539",
+      "total": 194
+    }
+  ],
+  "T07": [
+    {
+      "kind": "tally",
+      "layout": "b",
+      "school": "SB-6553",
+      "ref": "CH-85065",
+      "year": "2026-27",
+      "date": "07 Apr 2026",
+      "rows": [
+        [
+          4,
+          "Science",
+          "English",
+          73
+        ],
+        [
+          5,
+          "Science",
+          "English",
+          80
+        ],
+        [
+          4,
+          "English",
+          "English",
+          112
+        ]
+      ],
+      "rid": "IN-797",
+      "total": 265
+    },
+    {
+      "kind": "issue",
+      "layout": "b",
+      "school": "SB-6553",
+      "ref": "CH-85065",
+      "year": "2026-27",
+      "date": "06 Apr 2026",
+      "rows": [
+        [
+          4,
+          "Science",
+          "English",
+          73
+        ],
+        [
+          5,
+          "Science",
+          "English",
+          80
+        ],
+        [
+          4,
+          "English",
+          "English",
+          112
+        ]
+      ],
+      "rid": "OUT-409",
+      "total": 265
+    }
+  ],
+  "T08": [
+    {
+      "kind": "issue",
+      "layout": "a",
+      "school": "SB-2588",
+      "ref": "CH-59956",
+      "year": "2026-27",
+      "date": "06 Apr 2026",
+      "rows": [
+        [
+          4,
+          "Science",
+          "English",
+          99
+        ],
+        [
+          5,
+          "Science",
+          "English",
+          60
+        ]
+      ],
+      "rid": "OUT-431",
+      "total": 159
+    },
+    {
+      "kind": "tally",
+      "layout": "a",
+      "school": "SB-2588",
+      "ref": "CH-59956",
+      "year": "2026-27",
+      "date": "07 Apr 2026",
+      "rows": [
+        [
+          4,
+          "Science",
+          "Assamese",
+          99
+        ],
+        [
+          5,
+          "Science",
+          "English",
+          60
+        ]
+      ],
+      "rid": "IN-682",
+      "total": 159
+    }
+  ],
+  "T09": [
+    {
+      "kind": "issue",
+      "layout": "b",
+      "school": "SB-5550",
+      "ref": "CH-62017",
+      "year": "2026-27",
+      "date": "06 Apr 2026",
+      "rows": [
+        [
+          5,
+          "Science",
+          "English",
+          113
+        ],
+        [
+          6,
+          "Science",
+          "English",
+          122
+        ],
+        [
+          5,
+          "English",
+          "English",
+          93
+        ],
+        [
+          6,
+          "English",
+          "English",
+          42
+        ]
+      ],
+      "rid": "OUT-481",
+      "total": 370
+    },
+    {
+      "kind": "tally",
+      "layout": "b",
+      "school": "SB-5550",
+      "ref": "CH-62017",
+      "year": "2026-27",
+      "date": "07 Apr 2026",
+      "rows": [
+        [
+          5,
+          "Science",
+          "English",
+          null
+        ],
+        [
+          6,
+          "Science",
+          "English",
+          122
+        ],
+        [
+          5,
+          "English",
+          "English",
+          93
+        ],
+        [
+          6,
+          "English",
+          "English",
+          42
+        ]
+      ],
+      "rid": "IN-597",
+      "blur": true,
+      "total": 370
+    }
+  ],
+  "T10": [
+    {
+      "kind": "issue",
+      "layout": "a",
+      "school": "SB-4840",
+      "ref": "CH-88981",
+      "year": "2026-27",
+      "date": "06 Apr 2026",
+      "rows": [
+        [
+          6,
+          "Science",
+          "Assamese",
+          129
+        ],
+        [
+          6,
+          "Science",
+          "English",
+          111
+        ],
+        [
+          6,
+          "English",
+          "English",
+          60
+        ]
+      ],
+      "rid": "OUT-381",
+      "total": 300
+    },
+    {
+      "kind": "tally",
+      "layout": "a",
+      "school": "SB-4840",
+      "ref": "CH-88981",
+      "year": "2026-27",
+      "date": "07 Apr 2026",
+      "rows": [
+        [
+          6,
+          "English",
+          "English",
+          60
+        ],
+        [
+          6,
+          "Science",
+          "English",
+          111
+        ],
+        [
+          6,
+          "Science",
+          "Assamese",
+          129
+        ]
+      ],
+      "rid": "IN-706",
+      "total": 300
+    }
+  ],
+  "T11": [
+    {
+      "kind": "issue",
+      "layout": "b",
+      "school": "SB-8007",
+      "ref": "CH-30066",
+      "year": "2026-27",
+      "date": "06 Apr 2026",
+      "rows": [
+        [
+          5,
+          "Science",
+          "Assamese",
+          67
+        ],
+        [
+          6,
+          "Science",
+          "Assamese",
+          49
+        ]
+      ],
+      "rid": "OUT-312",
+      "total": 116
+    },
+    {
+      "kind": "tally",
+      "layout": "b",
+      "school": "SB-8007",
+      "ref": "CH-30066",
+      "year": "2026-27",
+      "date": "07 Apr 2026",
+      "rows": [
+        [
+          5,
+          "Science",
+          "Assamese",
+          76
+        ],
+        [
+          6,
+          "Science",
+          "Assamese",
+          49
+        ]
+      ],
+      "rid": "IN-608",
+      "total": 125
+    }
+  ],
+  "T12": [
+    {
+      "kind": "issue",
+      "layout": "a",
+      "school": "SB-7679",
+      "ref": "CH-74310",
+      "year": "2026-27",
+      "date": "06 Apr 2026",
+      "rows": [
+        [
+          3,
+          "Mathematics",
+          "English",
+          56
+        ],
+        [
+          4,
+          "Mathematics",
+          "English",
+          72
+        ],
+        [
+          3,
+          "English",
+          "English",
+          70
+        ]
+      ],
+      "rid": "OUT-387",
+      "total": 198
+    },
+    {
+      "kind": "wrong",
+      "layout": "a",
+      "school": "SB-7679",
+      "ref": "CH-74310",
+      "year": "2026-27",
+      "date": "07 Apr 2026",
+      "rows": [
+        [
+          3,
+          "Mathematics",
+          "English",
+          56
+        ],
+        [
+          4,
+          "Mathematics",
+          "English",
+          72
+        ],
+        [
+          3,
+          "English",
+          "English",
+          70
+        ]
+      ],
+      "rid": "IN-558",
+      "total": 198
+    }
+  ],
+  "T13": [
+    {
+      "kind": "issue",
+      "layout": "b",
+      "school": "SB-7958",
+      "ref": "CH-88817",
+      "year": "2026-27",
+      "date": "06 Apr 2026",
+      "rows": [
+        [
+          4,
+          "Science",
+          "English",
+          129
+        ],
+        [
+          5,
+          "Science",
+          "English",
+          44
+        ]
+      ],
+      "rid": "OUT-370",
+      "total": 173
+    },
+    {
+      "kind": "tally",
+      "layout": "b",
+      "school": "SB-7958",
+      "ref": "CH-88817",
+      "year": "2026-27",
+      "date": "07 Apr 2026",
+      "rows": [
+        [
+          4,
+          "Science",
+          "English",
+          129
+        ],
+        [
+          5,
+          "Science",
+          "English",
+          44
+        ]
+      ],
+      "rid": "IN-756",
+      "hand": true,
+      "total": 173
+    }
+  ],
+  "T14": [
+    {
+      "kind": "issue",
+      "layout": "a",
+      "school": "SB-7324",
+      "ref": "CH-15910",
+      "year": "2026-27",
+      "date": "06 Apr 2026",
+      "rows": [
+        [
+          6,
+          "Mathematics",
+          "Assamese",
+          86
+        ],
+        [
+          7,
+          "Mathematics",
+          "Assamese",
+          70
+        ],
+        [
+          6,
+          "English",
+          "English",
+          71
+        ],
+        [
+          7,
+          "English",
+          "English",
+          46
+        ]
+      ],
+      "rid": "OUT-321",
+      "total": 273
+    },
+    {
+      "kind": "tally",
+      "layout": "a",
+      "school": "SB-7324",
+      "ref": "CH-15910",
+      "year": "2026-27",
+      "date": "07 Apr 2026",
+      "rows": [
+        [
+          6,
+          "Mathematics",
+          "Assamese",
+          86
+        ],
+        [
+          7,
+          "Mathematics",
+          "Assamese",
+          70
+        ],
+        [
+          6,
+          "English",
+          "English",
+          71
+        ],
+        [
+          7,
+          "English",
+          "English",
+          46
+        ]
+      ],
+      "rid": "IN-818",
+      "total": 273
+    }
+  ],
+  "T15": [
+    {
+      "kind": "issue",
+      "layout": "c",
+      "school": "SB-2879",
+      "ref": "CH-96839",
+      "year": "2026-27",
+      "date": "06 Apr 2026",
+      "rows": [
+        [
+          4,
+          "Mathematics",
+          "Assamese",
+          99
+        ],
+        [
+          5,
+          "Mathematics",
+          "Assamese",
+          94
+        ],
+        [
+          4,
+          "English",
+          "English",
+          82
+        ]
+      ],
+      "rid": "OUT-450",
+      "total": 275
+    },
+    {
+      "kind": "tally",
+      "layout": "c",
+      "school": "SB-2879",
+      "ref": "CH-96839",
+      "year": "2026-27",
+      "date": "07 Apr 2026",
+      "rows": [
+        [
+          4,
+          "English",
+          "English",
+          82
+        ],
+        [
+          5,
+          "Mathematics",
+          "Assamese",
+          94
+        ],
+        [
+          4,
+          "Mathematics",
+          "Assamese",
+          99
+        ]
+      ],
+      "rid": "IN-568",
+      "total": 275
+    }
+  ],
+  "T16": [
+    {
+      "kind": "issue",
+      "layout": "c",
+      "school": "SB-8676",
+      "ref": "CH-69455",
+      "year": "2026-27",
+      "date": "06 Apr 2026",
+      "rows": [
+        [
+          4,
+          "Science",
+          "English",
+          80
+        ],
+        [
+          5,
+          "Science",
+          "English",
+          55
+        ]
+      ],
+      "rid": "OUT-385",
+      "total": 135
+    },
+    {
+      "kind": "tally",
+      "layout": "c",
+      "school": "SB-8676",
+      "ref": "CH-69455",
+      "year": "2026-27",
+      "date": "07 Apr 2026",
+      "rows": [
+        [
+          6,
+          "Science",
+          "English",
+          80
+        ],
+        [
+          5,
+          "Science",
+          "English",
+          55
+        ]
+      ],
+      "rid": "IN-709",
+      "total": 135
+    }
+  ],
+  "T17": [
+    {
+      "kind": "issue",
+      "layout": "c",
+      "school": "SB-4362",
+      "ref": "CH-71547",
+      "year": "2026-27",
+      "date": "06 Apr 2026",
+      "rows": [
+        [
+          5,
+          "Science",
+          "English",
+          126
+        ],
+        [
+          6,
+          "Science",
+          "English",
+          126
+        ],
+        [
+          5,
+          "English",
+          "English",
+          83
+        ]
+      ],
+      "rid": "OUT-381",
+      "total": 335
+    },
+    {
+      "kind": "tally",
+      "layout": "c",
+      "school": "SB-4362",
+      "ref": "CH-71547",
+      "year": "2026-27",
+      "date": "07 Apr 2026",
+      "rows": [
+        [
+          5,
+          "Science",
+          "English",
+          null
+        ],
+        [
+          6,
+          "Science",
+          "English",
+          126
+        ],
+        [
+          5,
+          "English",
+          "English",
+          83
+        ]
+      ],
+      "rid": "IN-521",
+      "blank": true,
+      "total": 335
+    }
+  ],
+  "T18": [
+    {
+      "kind": "tally",
+      "layout": "c",
+      "school": "SB-3438",
+      "ref": "CH-93713",
+      "year": "2026-27",
+      "date": "07 Apr 2026",
+      "rows": [
+        [
+          5,
+          "Mathematics",
+          "English",
+          119
+        ],
+        [
+          6,
+          "Mathematics",
+          "English",
+          57
+        ]
+      ],
+      "rid": "IN-804",
+      "total": 176
+    },
+    {
+      "kind": "issue",
+      "layout": "c",
+      "school": "SB-3438",
+      "ref": "CH-93713",
+      "year": "2026-27",
+      "date": "06 Apr 2026",
+      "rows": [
+        [
+          5,
+          "Mathematics",
+          "English",
+          119
+        ],
+        [
+          6,
+          "Mathematics",
+          "English",
+          57
+        ]
+      ],
+      "rid": "OUT-447",
+      "total": 176
+    }
+  ],
+  "T19": [
+    {
+      "kind": "issue",
+      "layout": "c",
+      "school": "SB-1938",
+      "ref": "CH-64554",
+      "year": "2026-27",
+      "date": "06 Apr 2026",
+      "rows": [
+        [
+          3,
+          "Mathematics",
+          "English",
+          119
+        ],
+        [
+          4,
+          "Mathematics",
+          "English",
+          69
+        ],
+        [
+          3,
+          "English",
+          "English",
+          84
+        ],
+        [
+          4,
+          "English",
+          "English",
+          131
+        ]
+      ],
+      "rid": "OUT-431",
+      "total": 403
+    },
+    {
+      "kind": "tally",
+      "layout": "c",
+      "school": "SB-1938",
+      "ref": "CH-64564",
+      "year": "2026-27",
+      "date": "07 Apr 2026",
+      "rows": [
+        [
+          3,
+          "Mathematics",
+          "English",
+          119
+        ],
+        [
+          4,
+          "Mathematics",
+          "English",
+          69
+        ],
+        [
+          3,
+          "English",
+          "English",
+          84
+        ],
+        [
+          4,
+          "English",
+          "English",
+          131
+        ]
+      ],
+      "rid": "IN-760",
+      "total": 403
+    }
+  ],
+  "T20": [
+    {
+      "kind": "issue",
+      "layout": "c",
+      "school": "SB-8811",
+      "ref": "CH-67839",
+      "year": "2026-27",
+      "date": "06 Apr 2026",
+      "rows": [
+        [
+          4,
+          "Science",
+          "Assamese",
+          60
+        ],
+        [
+          5,
+          "Science",
+          "Assamese",
+          114
+        ],
+        [
+          4,
+          "English",
+          "English",
+          89
+        ]
+      ],
+      "rid": "OUT-348",
+      "total": 263
+    },
+    {
+      "kind": "tally",
+      "layout": "c",
+      "school": "SB-8811",
+      "ref": "CH-67839",
+      "year": "2026-27",
+      "date": "07 Apr 2026",
+      "rows": [
+        [
+          4,
+          "Science",
+          "Assamese",
+          60
+        ],
+        [
+          5,
+          "Science",
+          "Assamese",
+          114
+        ]
+      ],
+      "rid": "IN-833",
+      "total": 174
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+ "case": "T15",
+ "method": "baseline",
+ "workflow_name": "KitabMilan - Single-pass",
+ "started_utc": "2026-12-28T16:22:03.259Z",
+ "ms": 9366,
+ "paused_for_human": false,
+ "decision": "REVIEW",
+ "page_text": [
+  "Single-pass comparison",
+  "Extract",
+  "Done",
+  "Route",
+  "REVIEW",
+  "Finding",
+  "The challan (page 1) lists 99 + 94 + 82 = 275 total copies, but the school receipt (page 2) lists 82 + 94 + 99 = 275 total copies. The row sums and printed totals agree, but the row order differs (English first on the challan vs Mathematics first on the receipt), so the forms do not fully agree."
+ ]
+}

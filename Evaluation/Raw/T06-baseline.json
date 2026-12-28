@@ -1,0 +1,18 @@
+{
+ "case": "T06",
+ "method": "baseline",
+ "workflow_name": "KitabMilan - Single-pass",
+ "started_utc": "2026-12-28T16:19:59.351Z",
+ "ms": 8630,
+ "paused_for_human": false,
+ "decision": "REVIEW",
+ "page_text": [
+  "Single-pass comparison",
+  "Extract",
+  "Done",
+  "Route",
+  "REVIEW",
+  "Finding",
+  "The school code differs between the two forms: SB-4073 on the issue challan (page 1) versus SB-4074 on the school receipt tally (page 2). The challan reference (CH-15731), session (2026-27), row sums (120 + 74 = 194), printed total (194), and copies by class/subject/medium all agree, but the mismatched school code requires REVIEW."
+ ]
+}

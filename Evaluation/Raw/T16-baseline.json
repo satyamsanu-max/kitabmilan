@@ -1,0 +1,18 @@
+{
+ "case": "T16",
+ "method": "baseline",
+ "workflow_name": "KitabMilan - Single-pass",
+ "started_utc": "2026-12-28T16:22:14.004Z",
+ "ms": 8093,
+ "paused_for_human": false,
+ "decision": "REVIEW",
+ "page_text": [
+  "Single-pass comparison",
+  "Extract",
+  "Done",
+  "Route",
+  "REVIEW",
+  "Finding",
+  "The challan (page 1) lists the school code as SB-8676, while the receipt (page 2) lists it as SB-8678. The challan reference (CH-69455) and session (2026-27) match, but the school code differs, so the forms do not agree."
+ ]
+}

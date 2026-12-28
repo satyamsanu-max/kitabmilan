@@ -1,0 +1,25 @@
+﻿ID,Layout,Expected route,Reason
+P01,A,MATCH,Same books and counts in reverse row order.
+P02,A,REVIEW,Class 6 Mathematics (Assamese) short by 10. Class 7 has 10 extra. Totals agree.
+P03,B,RESCAN,First tally quantity obscured. Do not derive it from the total.
+P04,B,REVIEW,Class 6 Mathematics (Assamese) appears under English on the tally. Totals agree.
+T01,B,REVIEW,Class 6 Mathematics (English) short by 7.
+T02,A,MATCH,Same books and counts in reverse row order.
+T03,A,REVIEW,Class 6 Mathematics (Assamese) short by 20. Class 7 has 20 extra. Totals agree.
+T04,B,RESCAN,No receipt tally supplied.
+T05,B,MATCH,All required fields and quantities match.
+T06,A,REVIEW,"School differs, SB-4073 vs SB-4074."
+T07,B,MATCH,Tally comes first. Values agree by book.
+T08,A,REVIEW,Class 4 Science (English) appears under Assamese on the tally. Totals agree.
+T09,B,RESCAN,First tally quantity obscured. Do not derive it from the total.
+T10,A,MATCH,Two media for one subject and class. Both counts agree.
+T11,B,REVIEW,Class 5 Science (Assamese) has 9 extra copies.
+T12,A,RESCAN,Lending register supplied in place of the receipt tally.
+T13,B,MATCH,Handwriting-style quantities match. Synthetic font only.
+T14,A,MATCH,All required fields and quantities match.
+T15,C,MATCH,Same books and counts in reverse row order.
+T16,C,REVIEW,Class 4 Science (English) appears as Class 6. Totals agree.
+T17,C,RESCAN,First tally quantity blank. Request completed copy.
+T18,C,MATCH,Tally comes first. Values agree by book.
+T19,C,REVIEW,"Challan differs, CH-64554 vs CH-64564."
+T20,C,REVIEW,Class 4 English (English) missing from a readable tally.

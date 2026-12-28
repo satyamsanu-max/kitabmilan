@@ -1,0 +1,18 @@
+{
+ "case": "T03",
+ "method": "baseline",
+ "workflow_name": "KitabMilan - Single-pass",
+ "started_utc": "2026-12-28T16:19:35.139Z",
+ "ms": 9277,
+ "paused_for_human": false,
+ "decision": "REVIEW",
+ "page_text": [
+  "Single-pass comparison",
+  "Extract",
+  "Done",
+  "Route",
+  "REVIEW",
+  "Finding",
+  "The two forms disagree on the Mathematics rows: the issue challan (page 1) lists Mathematics 100 (Class 6) and 100 (Class 7), while the school receipt tally (page 2) lists Mathematics 120 (Class 7) and 80 (Class 6). The printed totals (300) and the Science row (100) agree, but the Mathematics row figures do not, so the route is REVIEW."
+ ]
+}

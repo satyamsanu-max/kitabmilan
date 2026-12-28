@@ -1,0 +1,18 @@
+{
+ "case": "T05",
+ "method": "baseline",
+ "workflow_name": "KitabMilan - Single-pass",
+ "started_utc": "2026-12-28T16:19:52.715Z",
+ "ms": 5280,
+ "paused_for_human": false,
+ "decision": "MATCH",
+ "page_text": [
+  "Single-pass comparison",
+  "Extract",
+  "Done",
+  "Route",
+  "MATCH",
+  "Finding",
+  "not read"
+ ]
+}

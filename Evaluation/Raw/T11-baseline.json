@@ -1,0 +1,18 @@
+{
+ "case": "T11",
+ "method": "baseline",
+ "workflow_name": "KitabMilan - Single-pass",
+ "started_utc": "2026-12-28T16:21:20.546Z",
+ "ms": 7797,
+ "paused_for_human": false,
+ "decision": "REVIEW",
+ "page_text": [
+  "Single-pass comparison",
+  "Extract",
+  "Done",
+  "Route",
+  "REVIEW",
+  "Finding",
+  "The challan (page 1) lists 67 and 49 copies for Science, Assamese, Class 5 and Class 6 respectively, totaling 116. The receipt tally (page 2) lists 76 and 49 copies for the same rows, totaling 125. The school code (SB-8007), challan reference (CH-30066), session (2026-27), and medium (Assamese) are identical, but the row sums and printed totals disagree, so the route is REVIEW."
+ ]
+}

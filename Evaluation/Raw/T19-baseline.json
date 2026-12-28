@@ -1,0 +1,18 @@
+{
+ "case": "T19",
+ "method": "baseline",
+ "workflow_name": "KitabMilan - Single-pass",
+ "started_utc": "2026-12-28T16:24:00.050Z",
+ "ms": 3452,
+ "paused_for_human": false,
+ "decision": "REVIEW",
+ "page_text": [
+  "Single-pass comparison",
+  "Extract",
+  "Done",
+  "Route",
+  "REVIEW",
+  "Finding",
+  "The challan (page 1) lists CH-64554 while the receipt (page 2) lists CH-64564; the challan reference is wrong, so the route is REVIEW."
+ ]
+}

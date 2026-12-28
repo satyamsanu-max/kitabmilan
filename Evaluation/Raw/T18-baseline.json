@@ -1,0 +1,18 @@
+{
+ "case": "T18",
+ "method": "baseline",
+ "workflow_name": "KitabMilan - Single-pass",
+ "started_utc": "2026-12-28T16:22:40.541Z",
+ "ms": 62781,
+ "paused_for_human": false,
+ "decision": "REVIEW",
+ "page_text": [
+  "Single-pass comparison",
+  "Extract",
+  "Done",
+  "Route",
+  "REVIEW",
+  "Finding",
+  "The challan (page 2) and receipt (page 1) share the same school code SB-3438, session 2026-27, challan reference CH-93713, and row figures (119 Mathematics Class 5 English, 57 Mathematics Class 6 English), but the printed totals differ: the receipt shows 176 Total copies while the challan shows 176 Total copies. The row sums (176) agree, so the only discrepancy is the printed total, which is not a required field. No missing or unreadable field."
+ ]
+}
