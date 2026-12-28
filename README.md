@@ -1,6 +1,23 @@
 # KitabMilan
 
-Checks a depot's textbook challan against the school's receipt tally, book by book, using Patram 1.5 in the BharatGen Playground (Track 1, no code).
+**Finding missing textbooks when delivery totals match**
+
+Patram Innovision Hackathon by BharatGen. Theme: **Track 1: Paperwork on autopilot (BharatGen Playground, no code)**
+
+- [Watch the demo video](https://satyamsanu-max.github.io/kitabmilan/video.html) (1 min 30 s, AI voices)
+- [Try the practice demo](https://satyamsanu-max.github.io/kitabmilan/)
+- [Read the two-page report](KitabMilan-Report.pdf)
+- [Download the full package](KitabMilan-Submission.zip)
+
+![KitabMilan finds 20 short and 20 extra on packet T03](Screenshots/2-T03-shortage-and-route.jpg)
+
+## The problem
+A school expects 300 textbooks and counts 300 at delivery. Class 6 can still be 20 maths books short if Class 7 got 20 extra. KitabMilan helps a school stock keeper spot that before signing the receipt.
+
+## How it works
+1. Patram 1.5 reads the depot challan and the school receipt tally into tables. A third read looks for missing evidence.
+2. A Check block with 20 rules compares the school, challan, session and every class, subject and medium in code.
+3. It returns MATCH, REVIEW (recount) or RESCAN (get a clearer copy). A person handles every REVIEW and RESCAN.
 
 ## Run it
 1. Sign in at https://playground.bharatgen.com/vision/studio/build
@@ -33,11 +50,8 @@ The first baseline response on T12 was slow and its text was not saved, so that 
 - `Practice/`: 4 packets used while building
 - `Test/`: 20 scored packets
 - `Evaluation/`: expected routes, answer key, results, and raw output per run
+- `KitabMilan-demo.mp4`: demo video
 - `Demo/index.html`: offline practice page. It uses local rules, not Patram.
 
 ## Limits
-All forms are fictional, in English, with 2 to 4 book lines. At most two pages and 12 lines per page are supported. Different spellings of one subject go to REVIEW. The shortage figure is not meaningful on a RESCAN.
-
-## Links
-- Demo: https://satyamsanu-max.github.io/kitabmilan/
-- Video: https://satyamsanu-max.github.io/kitabmilan/video.html
+All forms are fictional, in English, with 2 to 4 book lines. At most two pages and 12 lines per page are supported. Different spellings of one subject go to REVIEW. The shortage figure is not meaningful on a RESCAN. On T17 every Patram reader missed a blank count, and only a code rule caught it. These results do not predict accuracy on phone photos or real records.
