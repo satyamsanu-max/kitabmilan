@@ -4,7 +4,7 @@
 
 Patram Innovision Hackathon by BharatGen. Theme: **Track 1: Paperwork on autopilot (BharatGen Playground, no code)**
 
-- [Watch the demo video](https://satyamsanu-max.github.io/kitabmilan/video.html) (1 min 30 s, AI voices)
+- [Watch the demo video](https://satyamsanu-max.github.io/kitabmilan/video.html) (1 min 36 s, AI voices)
 - [Try the practice demo](https://satyamsanu-max.github.io/kitabmilan/)
 - [Read the two-page report](KitabMilan-Report.pdf)
 - [Download the full package](KitabMilan-Submission.zip)
@@ -50,7 +50,7 @@ The first baseline response on T12 was slow and its text was not saved, so that 
 - `Practice/`: 4 packets used while building
 - `Test/`: 20 scored packets
 - `Evaluation/`: expected routes, answer key, results, and raw output per run
-- `KitabMilan-demo.mp4`: demo video
+- `KitabMilan-demo-v2.mp4`: demo video
 - `Demo/index.html`: offline practice page. It uses local rules, not Patram.
 
 ## Limits
